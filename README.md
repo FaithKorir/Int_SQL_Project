@@ -87,7 +87,7 @@ Analysis of customer behaviour, retention, and lifetime value of ecommerce compa
 - Focus on the First 3–6 Months of the Customer Journey
 - Launch Customer Win-Back Campaigns
 
-## Technical Tools
+## Technical Details
 
 **Database:** PostgreSQL
 
