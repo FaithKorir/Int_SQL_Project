@@ -91,6 +91,6 @@ Analysis of customer behaviour, retention, and lifetime value of ecommerce compa
 
 **Database:** PostgreSQL
 
-**Analysis tools:** PostgreSQL
+**Analysis tools:** PostgreSQL, DBeaver, pgAdmin
 
 **Visualization:** ChatGPT
